@@ -5,3 +5,5 @@ Welcome to the choices-choices-the-tech-stack wiki!
 
 [2. Ontwerpen](https://github.com/ArexanK/choices-choices-the-tech-stack/wiki/2.-Ontwerpen)
 
+[3. Bouwen](https://github.com/ArexanK/choices-choices-the-tech-stack/wiki/3.-Bouwen)
+
