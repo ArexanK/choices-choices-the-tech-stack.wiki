@@ -8,5 +8,5 @@
 
 * Data structuur
 
-IK heb uitgelegd hoe ik mijn data structuur heb opgebouwd dit is te vinden op 
+IK heb uitgelegd hoe ik mijn data structuur heb opgebouwd dit is te vinden op [bouwen](https://github.com/ArexanK/choices-choices-the-tech-stack/wiki/3.-Bouwen), via visuel modeler kan je zien hoe de opbouw is. 
 
